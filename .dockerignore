@@ -1,0 +1,7 @@
+**/node_modules
+app/src/vendor
+app/web/dist
+app/src/cache/*
+app/src/log/*
+app/lib/confs/Conf.php
+*.zip
