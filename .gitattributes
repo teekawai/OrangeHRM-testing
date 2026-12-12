@@ -1,0 +1,2 @@
+# Docker build (prettier, bash) cần LF, kể cả khi clone trên Windows
+* text=auto eol=lf
